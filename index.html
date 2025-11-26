@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Rohaan | Portfolio</title>
+
+  <!-- Linking styles.ccs.. -->
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+
+
+
+<body>
+
+  <!-- _____________________________________________________  HEADER / NAV BAR  _____________________________________________________ -->
+
+  <header class="topbar">
+
+    <div class="logo-name">
+      <img src="images/logo.jpg" alt="Logo" class="logo">
+      <span class="my-name">Muhammad Rohaan | Portfolio</span>
+    </div>
+
+    <nav class="nav-buttons">
+      <button onclick="scrollToSection('about')">About</button>
+      <button onclick="scrollToSection('education')">Education</button>
+      <button onclick="scrollToSection('skills')">Skills</button>
+      <button onclick="scrollToSection('experience')">Experience</button>
+      <button onclick="scrollToSection('projects')">Projects</button>
+      <button onclick="scrollToSection('contactForm')" style="margin-right: 80px;">Contact</button>
+    </nav>
+
+  </header>
+
+
+
+  <!-- _____________________________________________________  HERO SECTION  _____________________________________________________ -->
+
+  <section id="hero" class="hero-section">
+
+  <div class="hero-left">
+    <h1>Hello World... <br> I'm <span class="name-gradient">Muhammad Rohaan</span></h1> <br>
+    
+    <p>I build accessible, responsive, and stylized websites, along with small computer games. 
+    I'm currently studying Computer Science with a pint of Artificial Intelligence and enjoy
+    turning ideas into working projects, full of passion and fruition.</p>
+    
+    <br><br><br>
+    <div class="hero-buttons">
+      <button onclick="scrollToSection('projects')">View Projects</button>
+      <button onclick="scrollToSection('contactForm')">Contact Me</button>
+    </div>
+
+    <br>
+    <div class="hero-stats">
+      <div class="stat">
+        <span>2+</span>
+        <span>Projects</span>
+      </div>
+      <div class="stat">
+        <span>3</span>
+        <span>Years of Learning</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="profile-card">
+      <img src="images/your-photo.jpg" alt="Muhammad Rohaan" class="profile-photo">
+    </div> <br>
+    <p>Intermediate Graduate, Computer Science — FAST University, Karachi. Interested in both front-end and back-end development, UI/UX, and small games & apps.</p>
+    <p>
+      <a href="https://github.com/K250026MuhammadRohaan">GitHub</a> <a href="https://www.linkedin.com/in/muhammad-rohaan-43b360384/">LinkedIn</a>
+    </p>
+  </div>
+
+</section>
+
+
+
+  <!-- _____________________________________________________  SECTIONS  _____________________________________________________ -->
+
+
+  <!-- ==========  ABOUT  ========== -->
+  <section id="about" class="section" style="background: linear-gradient(to bottom, rgb(7, 17, 32), rgb(13, 19, 45));">
+    <div class="section-container">
+      <h2 style="margin-top: 75px;">About Me</h2>
+
+      <div class="side-image-flex">
+        <div>
+          <p style="color: rgb(185, 216, 243);">
+            I am both an experienced back-end, and a learning front-end developer. I've been 
+            an avid fan of technology in-general, all my life. And when I found out that we 
+            individuals are able to learn, implement and ultimately hone our skills in a 
+            creative field such as web and software development, and with interesting topics 
+            like websites and games, I knew what my step forward should be. Since then, I've 
+            only looked forward, with the thought of a single quote...
+          </p><br>
+
+          <p style="color: rgb(252, 253, 173); font-family:Verdana, Geneva, Tahoma, sans-serif; font-weight: bold; font-size: 1em; padding-bottom: 15px;">
+            "Just a Pencil and a Dream isn't enough. You have to have Heart."<br>
+            — Joey Drew
+          </p>
+        </div>
+        <img class="side-image" src="images/about-image.jpg" alt="About-Image">
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========  EDUCATION  ========== -->
+  <section id="education" class="section" style="background: linear-gradient(to bottom, rgb(7, 17, 32), rgb(13, 19, 45));">
+    <div class="section-container">
+      <h2 style="margin-top: 75px; margin-bottom: 95px;">Education</h2>
+
+      <div class="side-image-flex">
+
+        <div class="image-column">
+          <img class="side-image" src="images/edu1-image.jpg" alt="Education1-Image">
+          <img class="side-image" src="images/edu2-image.jpg" alt="Education2-Image">
+        </div>
+
+        <div class="timeline">
+
+          <!-- ENTRY 1 -->
+          <div class="timeline-item">
+            <div class="date">2025 — Present</div>
+            <div class="edu-list">
+              <div>B.Sc. Computer Science</div>
+              <br>
+              <div>FAST University — Karachi, Pakistan</div>
+              <br>
+              <div>Relevant: Web Development, Data Structures, Assembly Course</div>
+              <br>
+            </div>
+          </div>
+
+          <!-- ENTRY 2 -->
+          <div class="timeline-item">
+            <div class="date">2023 — 2025</div>
+            <div class="edu-list">
+              <div>Intermediate (Computer Science)</div>
+              <br>
+              <div>Commecs College — Karachi, Pakistan</div>
+              <br>
+              <div>Relevant: Web Development, Programming Fundamentals, Game Development</div>
+              <br>
+            </div>
+          </div>
+
+          <!-- ENTRY 3 -->
+          <div class="timeline-item">
+            <div class="date">2021 — 2023</div>
+            <div class="edu-list">
+              <div>Matriculation (Computer Science)</div>
+              <br>
+              <div>L.F.S School — Karachi, Pakistan</div>
+              <br>
+              <div>Relevant: HTML Basics, Basics of Programming, C++ Programming</div>
+              <br>
+            </div>
+          </div>
+
+        </div>
+      </div> 
+
+    </div>
+  </section>
+
+
+  <!-- ==========  SKILLS  ========== -->
+  <section id="skills" class="section" style="background: linear-gradient(to bottom, rgb(7, 17, 32), rgb(13, 19, 45));">
+    <div class="section-container">
+      <h2 style="margin-top: 100px;">Skills</h2>
+      <p class="edu-list">A quick look at my primary technical skills. Note that the Percentages are self-assessed and are not to be taken too literally.</p>
+      <br><br><br>
+
+      <div class="skills-container">
+      
+        <div class="skill" data-percent="85">
+          <div class="skill-header">
+            <span>HTML & CSS</span>
+            <span class="percent">0%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+          <div class="skill-sub">Responsive Sites, Flexbox, Grid</div>
+        </div>
+      
+        <div class="skill" data-percent="40">
+          <div class="skill-header">
+            <span>JavaScript</span>
+            <span class="percent">0%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+          <div class="skill-sub">Frameworks, Interactive Sites</div>
+        </div>
+      
+        <div class="skill" data-percent="80">
+          <div class="skill-header">
+            <span>C / C++</span>
+            <span class="percent">0%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+          <div class="skill-sub">Raylib Games, Desktop Apps</div>
+        </div>
+      
+        <div class="skill" data-percent="88">
+          <div class="skill-header">
+            <span>Git & GitHub</span>
+            <span class="percent">0%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+          <div class="skill-sub">Workflows, Pull Requests, Merging</div>
+        </div>
+
+        <div class="skill" data-percent="45">
+          <div class="skill-header">
+            <span>Python</span>
+            <span class="percent">0%</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill"></div>
+          </div>
+          <div class="skill-sub">PyGame Projects, AI tracking</div>
+        </div>
+      
+      </div> <br><br><br>
+    </div>
+  </section>
+
+
+  <!-- ==========  EXPERIENCE  ========== -->
+  <section id="experience" class="section" style="background: linear-gradient(to bottom, rgb(7, 17, 32), rgb(13, 19, 45));">
+    <div class="section-container">
+      <h2 style="margin-top: 75px;">Experience</h2>
+
+      <div class="side-image-flex" style="gap: 200px;">
+        <div>
+          <p style="color: rgb(134, 199, 255); margin-bottom: 50px;">
+            Over the past few years, I have gained practical experience in software and web development through
+            projects, internships, and freelance work. My experience spans back-end development, front-end enhancements,
+            small game creation, and collaborative coding workflows.
+          </p><br><br><br><br>
+
+          <!-- Job / Experience Entry 1 -->
+          <div style="color: rgb(170, 254, 249); font-family:Verdana, Geneva, Tahoma, sans-serif; margin-bottom: 20px;" class="edu-list">
+            <strong>— Web Developer Intern</strong> — Tech Solutions Inc., Karachi<br>
+            <span style="font-size: 0.9em; color: rgb(185, 216, 243);">Jan 2024 — Present</span> <br><br>
+            <p style="margin-top: 5px; font-size: 0.9em;" class="edu-list">
+              Developed responsive websites using HTML, CSS, and JavaScript.
+              Collaborated with senior developers to enhance web applications
+              and implemented interactive UI features.
+            </p> <br><br><br>
+          </div>
+
+          <!-- Job / Experience Entry 2 -->
+          <div style="color: rgb(170, 254, 249); font-family:Verdana, Geneva, Tahoma, sans-serif; margin-bottom: 20px;" class="edu-list">
+            <strong>— Freelance Web & Game Developer</strong> — Self-Employed<br>
+            <span style="font-size: 0.9em; color: rgb(185, 216, 243);">2023 — 2024</span> <br><br>
+            <p style="margin-top: 5px; font-size: 0.9em;" class="edu-list">
+              Built small web projects and desktop games using C++, Python,
+              and Raylib. Managed end-to-end project development, from design to
+              deployment, while refining programming and problem-solving skills.
+            </p> <br><br><br>
+          </div>
+
+          <!-- Job / Experience Entry 3 -->
+          <div style="color: rgb(170, 254, 249); font-family:Verdana, Geneva, Tahoma, sans-serif; margin-bottom: 20px;" class="edu-list">
+            <strong>— Student Assistant</strong> — Commecs College, Karachi<br>
+            <span style="font-size: 0.9em; color: rgb(185, 216, 243);">2023 — 2024</span> <br><br>
+            <p style="margin-top: 5px; font-size: 0.9em;" class="edu-list">
+              Assisted lecturers with lab sessions and tutorials, guided students
+              on programming exercises, and supported academic projects related to
+              web development and game design.
+            </p> <br><br><br>
+          </div>
+
+        </div>
+
+        <div class="image-column">
+          <img class="side-image" src="images/exp1-image.jpeg" alt="Experience1-Image" style="margin-top: 115px;">
+          <img class="side-image" src="images/exp2-image.png" alt="Experience2-Image" style="margin-top: 115px;">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========  PROJECTS  ========== -->
+  <section id="projects" class="section" style="background: linear-gradient(to bottom, rgb(7, 17, 32), rgb(13, 19, 45));">
+    <div class="section-container">
+      <h2 style="margin-top: 75px;">Projects</h2>
+      <p style="color: rgb(185, 216, 243); margin-bottom: 50px;">
+        Here are some of my finest projects, showcasing web development and small games and applications. Click on
+        the links below to view the github repository, where the full code resides / view the developed live websites.
+      </p> <br><br>
+
+      <div class="projects-flex" style="display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; margin-top: 30px;">
+
+        <!-- Project 1 -->
+        <div class="project-card" style="background-color: rgb(20, 30, 55); border-radius: 15px; overflow: hidden; flex: 1; min-width: 250px; max-width: 32%;">
+          <img src="images/project1.jpg" alt="Project 1" style="width: 100%; height: auto; display: block;">
+          <div style="padding: 15px; color: rgb(185, 216, 243);"> <br>
+            <strong style="font-size: 1.5em;">My Portfolio Website</strong><br><br>
+            <p style="font-size: 0.9em; margin: 5px 0;">
+              A personal portfolio website built with HTML, CSS, and JavaScript showcasing my skills, projects, and contact info.
+            </p> <br>
+            <a href="https://muhammadrohaan.vercel.app/" target="_blank" style="color: rgb(252, 253, 173); text-decoration: none;">View Website</a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" style="background-color: rgb(20, 30, 55); border-radius: 15px; overflow: hidden; flex: 1; min-width: 250px; max-width: 32%;">
+          <img src="images/project2.jpg" alt="Project 2" style="width: 100%; height: auto; display: block;">
+          <div style="padding: 15px; color: rgb(185, 216, 243);"> <br>
+            <strong style="font-size: 1.5em;">Raylib Tic-Tac-Toe Game</strong><br><br>
+            <p style="font-size: 0.9em; margin: 5px 0;">
+              A GUI-based Tic-Tac-Toe game developed in C using Raylib, featuring a 2-player mode, interactive UI, and a competitive Leaderboard.
+            </p> <br>
+            <a href="https://github.com/K250026MuhammadRohaan/GUI-Based-Tic-Tac-Toe" target="_blank" style="color: rgb(252, 253, 173); text-decoration: none;">View on GitHub</a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" style="background-color: rgb(20, 30, 55); border-radius: 15px; overflow: hidden; flex: 1; min-width: 250px; max-width: 32%;">
+          <img src="images/project3.jpg" alt="Project 3" style="width: 100%; height: auto; display: block;">
+          <div style="padding: 15px; color: rgb(185, 216, 243);"> <br>
+            <strong style="font-size: 1.5em;">Python AI Tracker</strong><br><br>
+            <p style="font-size: 0.9em; margin: 5px 0;">
+              A Python project using AI to track and respond to object movement in real-time, developed with OpenCV and custom algorithms.
+              [NOT FINISHED]
+            </p> <br>
+            <a href="https://github.com/K250026MuhammadRohaan/Python-AI-Tracker" target="_blank" style="color: rgb(247, 81, 81); text-decoration: none;">View on GitHub</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========  CONTACT  ========== -->
+<section id="contactForm" class="section" style="background: linear-gradient(to bottom, rgb(7, 17, 32), rgb(13, 19, 45));">
+  <div class="section-container">
+    <h2 style="margin-top: 75px;">Contact Me</h2>
+    <p style="color: rgb(185, 216, 243); margin-bottom: 50px;">
+      Feel free to send me a message! Fill out the form below and I'll get back to you as soon as possible.
+    </p> <br>
+
+    <div class="contact-form-container" style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 30px;">
+      
+      <div class="contact-card" style="background-color: rgb(20, 30, 55); border-radius: 15px; padding: 30px; flex: 1; min-width: 300px; max-width: 600px; color: rgb(185, 216, 243); font-weight: 900;">
+        <form id="contactForm" style="display: flex; flex-direction: column; gap: 20px;">
+          
+          <!-- Name Input -->
+          <div style="display: flex; flex-direction: column;">
+            <label for="name" style="margin-bottom: 5px;">Name</label><br>
+            <input type="text" id="name" name="name" placeholder="Your Name" required 
+              style="padding: 10px; border-radius: 10px; border: none; background-color: rgb(13, 19, 45); color: rgb(185, 216, 243);"> <br>
+          </div>
+
+          <!-- Email Input -->
+          <div style="display: flex; flex-direction: column;">
+            <label for="email" style="margin-bottom: 5px;">Email</label><br>
+            <input type="email" id="email" name="email" placeholder="Your Email" required 
+              style="padding: 10px; border-radius: 10px; border: none; background-color: rgb(13, 19, 45); color: rgb(185, 216, 243);"> <br>
+          </div>
+
+          <!-- Message Input -->
+          <div style="display: flex; flex-direction: column;">
+            <label for="message" style="margin-bottom: 5px;">Message</label><br>
+            <textarea id="message" name="message" placeholder="Your Message" rows="6" required
+              style="padding: 10px; border-radius: 10px; border: none; background-color: rgb(13, 19, 45); color: rgb(185, 216, 243); resize: none;"></textarea> <br>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" style="padding: 12px; border-radius: 10px; border: none; background-color: rgb(77, 86, 255); color: aliceblue; font-weight: bold; cursor: pointer; font-size: 1.2em;">
+            Send Message
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  
+  <!-- _____________________________________________________  FOOTER  _____________________________________________________ -->
+
+  <footer class="footer">
+    <div class="container">
+      <div>Made with Determination and a LOT of Coffee ☕ — FAST University Project — ©2025 Muhammad Rohaan</div>
+    </div>
+  </footer>
+  
+  <!-- Linking script.js -->
+  <script src="script.js"></script>
+</body>
+
+
+
+</html>

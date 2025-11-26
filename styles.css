@@ -1,0 +1,341 @@
+/* _____________________________________________________  WEBSITE BACKGROUND  _____________________________________________________ */
+
+body {
+  margin: 0;
+  padding: 0;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom, rgb(9, 23, 43), rgb(13, 19, 45));
+  background-repeat: no-repeat;   
+  background-attachment: fixed;  
+  background-size: cover;
+}
+
+
+
+/* _____________________________________________________  HEADER / TOP BAR  _____________________________________________________ */
+
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: linear-gradient(to right, #4a5dd6, #4d4ad6);
+  color: white;
+  border-radius: 0 0 15px 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  z-index: 1000;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* Logo + Name */
+.logo-name {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.my-name {
+  font-size: 1.5rem;
+  font-weight: 1000;
+}
+
+
+/* Navigation Buttons */
+.nav-buttons button {
+  margin-left: 15px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #12112c;
+  color: rgba(255, 255, 255, 0.782);
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+/* Navigation Buttons (Hover) */
+.nav-buttons button:hover {
+  background-color: #182798;
+  color: #fff;
+}
+
+
+
+/* _____________________________________________________  SECTIONS  _____________________________________________________ */
+
+.section {
+  
+  padding: 85px 75px;
+}
+
+.section-container {
+  background: linear-gradient(to bottom, rgb(20, 24, 76), rgb(6, 10, 30));
+  border-radius: 20px;
+  margin: 15px;
+  padding-top: 1px;      
+  padding-left: 100px;
+  padding-right: 100px;
+  padding-bottom: 75px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+}
+
+p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.list {
+  font-size: 1.2rem;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  line-height: 2.2;
+}
+
+.side-image {
+  width: 250px;
+  height: auto;
+  border-radius: 18px;
+  object-fit: cover;
+  flex-shrink: 0;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.side-image-flex {
+  display: flex;
+  align-items: flex-start; 
+  gap: 100px;
+}
+
+.image-column {
+  display: flex;
+  flex-direction: column;
+  gap: 125px;
+}
+
+/* =============================  Education SECTION  =============================*/
+
+.timeline {
+  display:flex;
+  flex-direction:column;
+  gap:75px;
+  padding-left: 100px;
+}
+
+.timeline-item {
+  display:flex;
+  gap:85px;
+  align-items:flex-start;
+}
+
+.date {
+  min-width:185px;
+  color:rgb(86, 114, 252);
+  font-weight:700;
+  font-size: 22px;
+}
+
+.edu-list {
+  color:rgb(181, 193, 255);
+  font-weight: bolder;
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 1.1em;
+}
+
+/* =============================  SKILLS SECTION  =============================*/
+
+.skills-section {
+  padding: 60px 50px;
+  background: #0d192d;
+  color: #fff;
+}
+
+.skills-container {
+  display: flex;
+  gap: 65px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.skill {
+  background: #111c34;
+  border-radius: 12px;
+  padding: 15px;
+  width: 220px;
+}
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.skill-bar {
+  background: #1f2a44;
+  border-radius: 8px;
+  height: 12px;
+  overflow: hidden;
+}
+
+.skill-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #7c3aed, #3b82f6);
+}
+
+.skill-sub {
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-top: 6px;
+}
+
+
+
+/* _____________________________________________________  FOOTER  _____________________________________________________ */
+
+.footer {
+  padding:18px 0px;
+  margin-top:18px;
+  text-align:center;
+  color: rgb(205, 205, 205);
+}
+
+
+
+/* _____________________________________________________  HERO SECTION  _____________________________________________________ */
+
+/* Hero - GENERAL */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 50px 75px 50px;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, rgb(7, 17, 32), rgb(13, 19, 45));
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  gap: 135px;
+}
+
+
+/* Hero - LEFT SIDE */
+.hero-left {
+  flex: 1;
+}
+
+.hero-left h1 {
+  font-size: 3rem;
+  margin-top: 100px;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.name-gradient {
+  background: linear-gradient(to right, #7c3aed, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #1f1846;
+  color: white;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.hero-buttons button:hover {
+  background-color: #622ebe;
+  color: white;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 20px;
+}
+
+.stat {
+  background-color: #10184b;
+  padding: 15px 25px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.stat span:first-child {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+
+/* Hero - RIGHT SIDE */
+.hero-right {
+  flex: 0.5;
+  text-align: center;
+  margin-top: 125px;
+  margin-right: 25px;
+}
+
+.profile-card {
+  width: 250px;
+  height: 250px;
+  background: linear-gradient(to bottom right, #3b82f6, #7c3aed);
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0 auto 20px auto;
+  overflow: hidden;
+}
+
+.profile-card img.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+
+.hero-right p a {
+  margin-right: 10px;
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.hero-right p a:hover {
+  text-decoration: underline;
+}
